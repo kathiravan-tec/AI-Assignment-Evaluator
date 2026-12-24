@@ -1,0 +1,7 @@
+Flask==3.1.1
+Flask-Cors==6.0.0
+Flask-JWT-Extended==4.7.1
+Flask-SQLAlchemy==3.1.1
+python-dotenv==1.1.1
+requests==2.32.4
+psutil==6.1.0

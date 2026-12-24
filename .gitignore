@@ -1,17 +1,4 @@
-# Local configuration and secrets
-backend/.env
-backend/.venv/
-backend/venv/
-
-# Local database and runtime files
-backend/*.db
-backend/__pycache__/
-
-# Frontend dependencies and build output
-frontend/node_modules/
-frontend/dist/
-
-# OS/editor noise
-.DS_Store
-Thumbs.db
-.vscode/
+venv/
+.env
+__pycache__/
+*.db
